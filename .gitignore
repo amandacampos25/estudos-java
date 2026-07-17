@@ -1,0 +1,21 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Arquivos compilados do Java
+out/
+*.class
+
+# Maven
+target/
+
+# Gradle
+build/
+.gradle/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
